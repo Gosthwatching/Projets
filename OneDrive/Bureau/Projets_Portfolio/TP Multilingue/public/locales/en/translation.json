@@ -1,0 +1,22 @@
+{
+  "title": "Join the Fellowship",
+  "subtitle": "One ring to bind them; orcs roam free. Join us to protect Middle-earth.",
+  "button.tolo": "Come",
+  "button.aragorn": "Call Aragorn",
+  "section.title": "Our Fellowship",
+  "cta.question": "Do you wish to join the Fellowship?",
+  "cta.answer": "Sauron is rising; we must act!",
+  "button.join": "Join now!",
+  "footer": "– the good path endures.",
+  "Characters": {
+    "frodo": "Frodo Baggins",
+    "sam": "Samwise Gamgee",
+    "aragorn": "Aragorn",
+    "legolas": "Legolas",
+    "gandalf": "Gandalf",
+    "gimli": "Gimli",
+    "merry": "Meriadoc Brandybuck",
+    "pippin": "Peregrin Took",
+    "boromir": "Boromir"
+  }
+}

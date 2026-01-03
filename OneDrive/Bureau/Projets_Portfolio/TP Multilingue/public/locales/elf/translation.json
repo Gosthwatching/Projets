@@ -1,0 +1,23 @@
+{
+  "title": "Govano i Govannas",
+  "subtitle": "Mîn neder maethyr; yrch cainen rîdh. Govano ven an beriad Ennor.",
+  "button.tolo": "Tolo",
+  "button.aragorn": "Govado Aragorn",
+  "section.title": "Govannas vín",
+  "cta.question": "Gi valmîs an govano i Govannas?",
+  "cta.answer": "Sauron úgâ; min i vaer!",
+  "button.join": "Govano ven sí!",
+  "footer": "– i path bain eward.",
+
+  "characters": {
+    "frodo": "Maura",
+    "sam": "Perhael",
+    "aragorn": "Estel",
+    "legolas": "Legolas",
+    "gandalf": "Mithrandir",
+    "gimli": "Gimli",
+    "merry": "Meriadoc",
+    "pippin": "Peregrin",
+    "boromir": "Boromir"
+  }
+}

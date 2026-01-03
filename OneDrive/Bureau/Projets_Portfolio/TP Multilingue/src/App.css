@@ -1,0 +1,45 @@
+.App {
+  font-family: 'Cinzel', serif;
+  text-align: center;
+  padding: 2rem;
+  background-color: #c4c4c4;
+  color: #2e2e2e;
+}
+
+body {
+  font-family: 'Cinzel', serif;
+  background: linear-gradient(to bottom, #f4f1ea, #e0d8c3);
+  color: #2e2e2e;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.character img {
+  width: 100px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.cta {
+  margin-top: 2rem;
+}
+
+button {
+  margin: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-weight: bold;
+  background-color: #c4a954;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.language-selector {
+  margin-bottom: 1rem;
+}
+

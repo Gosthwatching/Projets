@@ -1,0 +1,40 @@
+button {
+  background-color: #d4af37;
+  color: #2e2e2e;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  margin: 0.5rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #bfa133;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.character img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.character p {
+  margin-top: 0.5rem;
+  font-weight: bold;
+}
+
+.cta {
+  margin-top: 2rem;
+  background-color: #f8f4e5;
+  padding: 1rem;
+  border-radius: 8px;
+}
